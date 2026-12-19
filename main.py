@@ -1,11 +1,11 @@
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langchain_community.document_loaders import TextLoader
+from langchain_community.document_loaders import PyPDFLoader
 from langchain_core.prompts import ChatPromptTemplate
 
 load_dotenv()
 
-data = TextLoader("document loaders/notes.txt")
+data = PyPDFLoader("document loaders/DL_Sample.pdf")
 
 docs = data.load()
 
