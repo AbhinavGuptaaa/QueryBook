@@ -1,0 +1,44 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+
+# LLM Providers
+langchain-openai
+langchain-mistralai
+langchain-google-genai
+openai
+mistralai
+
+# Vector Database
+chromadb
+
+# Embedding Models
+sentence-transformers
+
+# Document Loaders
+pypdf
+unstructured
+beautifulsoup4
+lxml
+
+# Text Processing
+tiktoken
+
+# Environment Variables
+python-dotenv
+
+# Data Handling
+pandas
+numpy
+
+# Backend
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+
+# Utilities
+tqdm
+requests
