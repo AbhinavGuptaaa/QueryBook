@@ -1,10 +1,23 @@
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_community.document_loaders import TextLoader
+from langchain_core.prompts import ChatPromptTemplate
 
 load_dotenv()
 
+data = TextLoader("document loaders/notes.txt")
+
+docs = data.load()
+
+template = ChatPromptTemplate.from_messages([
+    ("system", "You are an AI that summarizes the text."),
+    ("human", "{data}")
+])
+
 model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
 
-result = model.invoke("Hello")
+prompt = template.format_messages(data=docs[0].page_content)
 
-print(result.content)
+result = model.invoke(prompt)
+
+print(result.text)
