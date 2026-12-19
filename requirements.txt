@@ -42,3 +42,7 @@ streamlit
 # Utilities
 tqdm
 requests
+
+# Research paper retrieval
+arxiv==2.4.1
+pymupdf
