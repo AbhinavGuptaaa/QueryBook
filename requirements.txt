@@ -1,48 +1,32 @@
 # LangChain
-langchain
 langchain-core
 langchain-community
+langchain-classic
+langchain-text-splitters
 
-# LLM Providers
-langchain-openai
-langchain-mistralai
+# Google Gemini
 langchain-google-genai
-openai
-mistralai
 
 # Vector Database
 chromadb
+langchain-chroma
 
-# Embedding Models
+# Local Embedding Models
+langchain-huggingface
 sentence-transformers
 
 # Document Loaders
 pypdf
-unstructured
-beautifulsoup4
-lxml
 
-# Text Processing
+# Token-Based Chunking
 tiktoken
 
 # Environment Variables
 python-dotenv
 
-# Data Handling
-pandas
-numpy
-
-# Backend
-fastapi
-uvicorn
-
 # Frontend
 streamlit
 
-# Utilities
-tqdm
-requests
-
-# Research paper retrieval
+# Research Paper Retrieval
 arxiv==2.4.1
 pymupdf
