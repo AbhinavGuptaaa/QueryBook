@@ -13,6 +13,7 @@ __pycache__/
 
 # Vector database
 chroma_db/
+book_chroma_db/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
