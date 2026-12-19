@@ -6,7 +6,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 load_dotenv()
 
-data = PyPDFLoader("document loaders/deeplearning.pdf")
+data = PyPDFLoader("document loaders/DL_Sample.pdf")
 
 docs = data.load()
 
