@@ -17,12 +17,11 @@ from langchain_core.prompts import ChatPromptTemplate
 load_dotenv()
 
 st.set_page_config(
-    page_title="RAG Book Assistant",
-    page_icon="📚",
+    page_title="QueryBook",
     layout="wide"
 )
 
-st.title("📚 RAG Book Assistant")
+st.title("QueryBook")
 st.write("Upload a PDF book and ask questions about its content.")
 
 # Upload PDF
